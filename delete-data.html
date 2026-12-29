@@ -33,6 +33,15 @@
       <li><strong>Windows.</strong> Clear the relevant fields and save Settings. To remove all local history and settings, close Proactiview and delete its settings.json file. If you used an older version, also check %LOCALAPPDATA%\Proactiview for an older settings.json file and a History folder. Proactiview may import those files again when it starts.</li>
     </ul>
     <p>Removing a saved key does not revoke it. To stop the key working elsewhere, revoke it in <a href="https://aistudio.google.com/apikey">Google AI Studio</a> or <a href="https://platform.openai.com/api-keys">OpenAI Platform</a>.</p>
+    <h2>Delete diagnostic logs and problem reports</h2>
+    <p>Deleting a conversation leaves the local diagnostic log in place. Proactiview removes entries older than 24 hours the next time it updates the log or prepares a report. To remove the log sooner, close Proactiview first.</p>
+    <ul>
+      <li><strong>Android.</strong> Clear storage as described below. This also removes your settings, saved keys and history.</li>
+      <li><strong>iPhone and iPad.</strong> Delete the app to remove its local data. Remove saved API keys first as described above.</li>
+      <li><strong>Mac.</strong> In Finder, open the Proactiview folder in the app's cache and delete events.log and any remaining Proactiview.txt report.</li>
+      <li><strong>Windows.</strong> Open %LOCALAPPDATA%\Proactiview\Diagnostics and delete events.log and any remaining Proactiview.txt report.</li>
+    </ul>
+    <p>Delete any drafts, sent messages and saved attachments separately. For a report you sent to the developers, contact the recipient listed in your email.</p>
     <h2>Delete other local copies</h2>
     <ul>
       <li><strong>Android.</strong> In Android Settings, open Apps, Proactiview, Storage and choose Clear storage to remove private app data. Separately delete photos and screenshots from the capture folder.</li>

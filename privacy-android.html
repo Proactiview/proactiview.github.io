@@ -19,7 +19,7 @@
 <body>
   <main>
     <h1>Proactiview privacy policy for Android</h1>
-    <p>Last updated <time datetime="2026-12-28">December 28, 2026</time>.</p>
+    <p>Last updated <time datetime="2026-12-29">December 29, 2026</time>.</p>
     <p>Paulina Gajoch provides Proactiview. You can use it without a Proactiview account. You supply an API key for Google Gemini, including Gemini Live Duplex, or for OpenAI GPT-Live. You can configure both providers. The app connects directly to the provider you use. The developers do not run a server that receives your calls, camera frames, transcripts or keys.</p>
     <h2>What leaves your device</h2>
     <ul>
@@ -41,6 +41,13 @@
       <li><strong>Controls and cache.</strong> You can mute the microphone, turn off video or end the call. If you enable the shake gesture, the phone processes motion readings locally. You can withdraw camera and microphone access in Android Settings. Voice samples and the voice catalogue can remain in the cache for up to seven days. You can clear the cache in Android Settings.</li>
       <li><strong>Updates.</strong> The GitHub build checks the public release endpoint and may download an updated APK from GitHub.</li>
     </ul>
+    <h2>Local diagnostic logs and problem reports</h2>
+    <p>In versions with <strong>Report a problem</strong>, Proactiview automatically records technical events on your device from the time you open the app, even if you do not save conversation history. The log contains event codes, UTC timestamps and some durations in milliseconds. These can show which model you used, when a call connected or ended, when you switched models, whether the microphone, camera, echo protection or web search was active, and when errors such as timeouts or quota limits occurred.</p>
+    <p>The log contains no API keys, messages, transcripts, system instructions, search terms, audio, images, screenshots or raw error messages. Each time Proactiview updates the log or prepares a report, it drops entries more than 24 hours old. Older entries can remain on disk while the app is closed. The log and the diagnostic report are each limited to 1 MB (1,000,000 bytes). Proactiview drops the oldest entries first to stay within that limit.</p>
+    <p>Proactiview does not upload these logs automatically or include them in requests to the AI providers. You can choose <strong>Report a problem</strong> in Help and contact to prepare a message with the app version and platform. When you include logs, the report also shows your settings at that moment, including model order, web search for each model, extra echo protection and how the app names photos.</p>
+    <p>On Android, <strong>Include technical logs</strong> is on by default. Turn it off to share your description without the log or the settings summary. This choice affects only that report. Local logging continues.</p>
+    <p><strong>Android.</strong> The settings summary also covers the shake gesture and its sensitivity, and whether the call menu and accessibility actions use the same list. Proactiview prepares an email to Paulina Gajoch with your description. If you include logs, the app provides a text attachment from memory. Access to the attachment through Proactiview expires after at most 15 minutes.</p>
+    <p>You decide whether to send the report. Your email or sharing service can retain a copy of the draft or attachment. If you send a report to the developers, we use it to investigate the problem and respond to you. The 24-hour limit applies to the local log only. Please keep API keys and private conversation details out of your description.</p>
     <h2>Exports, sharing and deletion</h2>
     <p>Exports can contain settings and conversation history in readable JSON. If you include API keys, they appear as plain text in the file. Check the option before exporting. A shared conversation can include its title and transcript. Anyone with access to the shared file, message or cloud folder may be able to read it.</p>
     <p>You can delete conversations from History and remove API keys in Settings. Deleting a conversation does not remove photos, exported files, copies held by recipients or data already sent to a provider. See <a href="https://proactiview.github.io/delete-data.html">how to delete your data</a>.</p>
